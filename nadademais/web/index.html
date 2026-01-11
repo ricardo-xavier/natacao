@@ -1,0 +1,44 @@
+<html>
+    <head>
+        <title>NadaDemais</title>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+        <script src="trainings.js"></script>
+        <script src="exercises.js"></script>
+        <script src="executions.js"></script>
+        <script src="utils.js"></script>
+    </head>
+    <body id="body" onload="getTrainings()">
+        <div id="trainings_div" style="display: block">
+            <h1>Treinos</h1>
+            <center>
+                <hr>
+                <div class="container" id="trainings">
+                </div>
+            </center>
+        </div>
+        <div id="exercises_div" style="display: none">
+            <h1>Exercícios</h1>
+            <h3 id="trainingId"></h3>
+            <center>
+                <hr>
+                <div class="container" id="exercises">
+                </div>
+                <input type="button" class="btn btn-warning" value="Voltar" onclick="backToTrainings()">
+            </center>
+        </div>
+        <div id="executions_div" style="display: none">
+            <h1>Execuções</h1>
+            <h3 id="exerciseId"></h3>
+            <center>
+                <hr>
+                <div class="container" id="executions">
+                </div>
+                <input type="button" class="btn btn-warning" value="Voltar" onclick="backToExercises()">
+            </center>
+        </div>
+    <body>
+</html>
